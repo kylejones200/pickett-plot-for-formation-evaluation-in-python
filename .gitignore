@@ -31,3 +31,5 @@ node_modules/
 .AppleDouble
 # Backup files (may contain secrets)
 *.bak
+.pytest_cache/
+.ruff_cache/
