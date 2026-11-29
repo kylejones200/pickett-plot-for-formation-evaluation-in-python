@@ -1,0 +1,7 @@
+Archie: Rw=0.030 ohm-m  a=1.00  m=2.00  n=2.00  seed=42
+Pay zone    n= 80  Sw median  25.1%  range  17.3% -  37.0%
+Transition  n= 60  Sw median  53.9%  range  34.0% -  70.8%
+Water       n= 80  Sw median  99.5%  range  80.3% - 123.7%
+water line: slope of log Rt vs log phi -2.047 -> m=2.047, Rw at phi=1: 0.0276 ohm-m
+pay samples with Sw in 20-40%: 74 of 80
+figure: figures/pickett_plot.png
